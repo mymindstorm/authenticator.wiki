@@ -1,3 +1,3 @@
 - If you lost your secrets or password no one here can help you. Look into account recovery options on the website you lost access to.
 - If something is broken or wrong with the extension open an issue [here](https://github.com/mymindstorm/authenticator/issues).
-- Information about how to use this extension is [here](https://github.com/Sneezry/authenticator/wiki/Introduction)
+- Information about how to use this extension is [here](https://github.com/Sneezry/authenticator/wiki/Introduction).
